@@ -3,3 +3,5 @@
 ```
 print("olá");
 ```
+- [x]Estudar para Sistemas operacionais
+- [x]Estudar GCM
